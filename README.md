@@ -3,7 +3,7 @@
 This project integrates a Large Language Model (LLM) with a Django REST API to analyze resumes uploaded by users and compare them with a given job description.
 It automatically evaluates skills, extracts important information, and generates a match score between the resume and the job description.
 
-*Project Overview*
+# Project Overview
 
 The AI Resume Matcher allows users to upload resumes (PDF/DOCX) and a job description.
 The backend processes the file, extracts the text, and uses an LLM to generate:
@@ -15,21 +15,21 @@ The backend processes the file, extracts the text, and uses an LLM to generate:
 * Suggestions for improvement
 * The Django API serves as the core logic, and the model communication is handled through OpenAI/LLM API calls.
 
-  *Features*
+  #Features
 
-Upload: Users can upload PDF or DOCX files.
+**Upload:** Users can upload PDF or DOCX files.
 
-utomatic Text Extraction: Built-in parsers read PDFs and Word documents.
+**utomatic Text Extraction:** Built-in parsers read PDFs and Word documents.
 
-AI-Powered Matching: Compares the resume content with the provided JD using an LLM.
+**AI-Powered Matching:** Compares the resume content with the provided JD using an LLM.
 
-Match Score: Generates a percentage score based on relevance.
+**Match Score:** Generates a percentage score based on relevance.
 
-Detailed Insights: Missing skills, strengths, weaknesses, and recommendations.
+**Detailed Insights:** Missing skills, strengths, weaknesses, and recommendations.
 
-REST API Endpoint: Simple API request using Django REST Framework.
+**REST API Endpoint:** Simple API request using Django REST Framework.
 
-  *Technologies Used*
+  # Technologies Used
 
 * Django & Django REST Framework: Backend API logic
 * Python: Core programming language
@@ -38,7 +38,7 @@ REST API Endpoint: Simple API request using Django REST Framework.
 * python-docx: For reading DOCX files
 * HTML/CSS/JS (optional): For frontend integration
 
-  *Installation*
+  # Installation
 1. Clone the repository
 git clone https://github.com/yourusername/ai-resume-matcher.git
 cd ai-resume-matcher
